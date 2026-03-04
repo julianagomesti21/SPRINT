@@ -1,0 +1,326 @@
+.Corpo {
+    background-image: url("img/fundo.jpg");
+background-size: 100% auto; /* 100% de largura, altura automática */
+    background-repeat: repeat-y; /* Repete apenas na vertical */
+    background-position: top center; /* Começa do topo, centralizado */
+    
+
+
+
+  
+
+}
+
+.CorpoH1 {
+    text-align: left;
+    font-weight: bold;
+    color: white;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    padding-bottom: 10%;
+
+    display: inline-block;
+    /* Faz a linha ter a mesma largura do texto */
+    border-bottom: 2px solid;
+    /* Define o gradiente na borda */
+    border-image: linear-gradient(to right, transparent, #c4c4c4, transparent) 1;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+
+.CorpoDiv1H2 {
+
+    color: white;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    padding-bottom: 3%;
+
+}
+
+.CorpoDiv2 img {
+    width: 100%;
+    /* Ajuste conforme necessário */
+    height: auto;
+
+    /* Combinação de gradientes lineares para todas as laterais */
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%),
+        /* Esquerda e Direita */
+        linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+    /* Superior e Inferior */
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%),
+        /* Esquerda e Direita */
+        linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+    /* Superior e Inferior */
+
+    /* Combina as máscaras (mostra apenas a interseção) */
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+}
+
+.CorpoDivBt1 {
+
+    background-image: url('img/bt01.jpg');
+    width: 500px;
+    height: 90px;
+    background-size: 100% 100%;
+    /* Estica a imagem para cobrir tudo */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    /* Garante que o fundo da div seja invisível */
+    border: none;
+    /* Remove qualquer borda residual */
+    cursor: pointer;
+    /* Faz o mouse virar a "mãozinha" de clique */
+
+
+}
+
+.CorpoDivBt1H1 {
+    color: white;
+    font-size: 27px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.CorpoDivBt2 {
+    background-image: url('img/bt02.jpg');
+    width: 400px;
+    height: 70px;
+    background-size: 100% 100%;
+    /* Estica a imagem para cobrir tudo */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    /* Garante que o fundo da div seja invisível */
+    border: none;
+    /* Remove qualquer borda residual */
+    cursor: pointer;
+    /* Faz o mouse virar a "mãozinha" de clique */
+
+
+}
+
+.CorpoDivBt2H1 {
+    color: white;
+    font-size: 27px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: center;
+    padding-left: 13%;
+
+}
+
+
+/*Segunda seção*/
+
+.S2{
+    padding-top: 9%;
+}
+
+
+.S2h1TituloPrincipal {
+    text-align: left;
+    font-weight: bold;
+    color: white;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    padding-top: 4%;
+}
+
+.S2Divimg {
+    width: 40px;
+}
+
+.S2Div1h2 {
+    padding-top: 2%;
+    color: white;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+
+
+.S2Div2 .p1 {
+    text-align: left;
+    padding-top: 2%;
+    color: #D4F672;
+      font-weight: bold;
+    font-size: 21px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.S2Div2 .p2 {
+    margin-top: 7%;
+    text-align: left;
+    padding-top: 2%;
+    color: #D4F672;
+      font-weight: bold;
+    font-size: 21px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+/*Terceira seção*/
+.S3{
+    margin-top: 10%;
+}
+
+
+.S3h1TituloPrincipal{
+
+      text-align: left;
+    font-weight: bold;
+    color: white;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    padding-top: 4%;
+    
+
+}
+
+
+.S3H2 {
+    text-align: center;
+    font-weight: bold;
+    color: rgb(16, 214, 198);
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    padding-bottom: 10%;
+
+    display: inline-block;
+    /* Faz a linha ter a mesma largura do texto */
+    border-bottom: 2px solid;
+    /* Define o gradiente na borda */
+    border-image: linear-gradient(to right, transparent, #c4c4c4, transparent) 1;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.S3 img{
+      width: 50%;
+    /* Ajuste conforme necessário */
+    height: auto;
+ 
+    /* Combinação de gradientes lineares para todas as laterais */
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%),
+        /* Esquerda e Direita */
+        linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+    /* Superior e Inferior */
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%),
+        /* Esquerda e Direita */
+        linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+    /* Superior e Inferior */
+ 
+    /* Combina as máscaras (mostra apenas a interseção) */
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+
+}
+
+/*Quarta seção*/
+
+
+.S4h1TituloPrincipal {
+    display: block; /* Ou mantenha inline-block se o pai estiver alinhado à esquerda */
+    text-align: left;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    
+    border-bottom: 2px solid;
+    border-image: linear-gradient(to right, #c4c4c4, transparent) 1; /* Mudei para começar sólido na esquerda */
+    
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+
+
+.DivFilha{
+    border: solid white;
+    border-radius: 10px;
+}
+
+
+
+.DivFilhaImgemImg{
+    width: 200px;
+    height: 100px;
+  text-align: left;
+}
+
+.DivTexto h1{
+    padding-top: 2%;
+    color: #FCD58B;
+    font-size: 16px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: justify;
+
+
+}
+
+.S4h1TituloSeegundo{
+    padding-top: 3%;
+
+
+    display: block; /* Ou mantenha inline-block se o pai estiver alinhado à esquerda */
+    text-align: left;
+    font-weight: bold;
+    color:#FCD58B;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    
+    border-bottom: 2px solid;
+    border-image: linear-gradient(to right, #c4c4c4, transparent) 1; /* Mudei para começar sólido na esquerda */
+    
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+
+
+
+
+}
+
+
+.DivFacInf{
+    text-align: left;
+}
+
+.DivFacInf img{
+    padding-top: 2%;
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%),
+        /* Esquerda e Direita */
+        linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+    /* Superior e Inferior */
+
+    text-align: left;
+    width:  300px;
+    height: 350px;
+}
+
+.SegundaDIV{
+    padding-top: 2%;
+}
+
+
+.div2 img{
+        mask-image:
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%),
+        /* Esquerda e Direita */
+        linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+    /* Superior e Inferior */
+
+    text-align: left;
+    width:  600px;
+    height: 450px;
+
+}
